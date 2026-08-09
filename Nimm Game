@@ -1,0 +1,18 @@
+class Solution(object):
+    def canWinNim(self, n):
+         return n % 4 != 0
+//multiple of 4 are our winning chances
+
+op:
+Example 1:
+Input: n = 4
+Output: false
+
+Example 2:
+Input: n = 1
+Output: true
+
+Example 3:
+Input: n = 2
+Output: true
+ 
