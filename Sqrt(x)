@@ -1,0 +1,8 @@
+class Solution(object):
+    def mySqrt(self, x):
+        r=int(x**0.5)
+        return r
+
+op:
+Input: x = 4
+Output: 2
